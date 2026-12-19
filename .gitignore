@@ -1,0 +1,58 @@
+# ===== Pastas que não fazem parte dos projetos Unity =====
+/5020/
+/Tower of Lazy Tutorials e a nossa historia com isto/
+
+# ===== Arquivos gerados pela Unity (recriados automaticamente ao abrir o projeto) =====
+/Unity/*/[Ll]ibrary/
+/Unity/*/[Tt]emp/
+/Unity/*/[Oo]bj/
+/Unity/*/[Ll]ogs/
+/Unity/*/[Uu]ser[Ss]ettings/
+/Unity/*/[Mm]emory[Cc]aptures/
+/Unity/*/[Rr]ecordings/
+/Unity/*/ProfilerCaptures/
+/Unity/*/Assets/AssetStoreTools*
+
+# IDE / solução do Visual Studio (gerados pela Unity)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash reports
+sysinfo.txt
+
+# Unity Version Control (Plastic SCM) – metadados locais
+.plastic/
+
+# Sistema operacional
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# ===== Testão: cópia acidental da Área de Trabalho/Documentos dentro de Assets =====
+/Unity/Testão/Assets/Guarda/Texturas Do Guarda/Materials/Área de Trabalho/
+/Unity/Testão/Assets/Guarda/Texturas Do Guarda/Materials/Área de Trabalho.meta
+
+# Atalhos do Windows que foram parar dentro de Assets
+*.lnk
+*.lnk.meta
+*.url
+*.url.meta

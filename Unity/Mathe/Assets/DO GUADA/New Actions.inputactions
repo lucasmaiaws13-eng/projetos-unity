@@ -1,0 +1,59 @@
+{
+    "version": 1,
+    "name": "New Actions",
+    "maps": [
+        {
+            "name": "ATTEMPT",
+            "id": "f4a16427-3279-4996-af7f-cc2e2e6f4579",
+            "actions": [
+                {
+                    "name": "Butão",
+                    "type": "Value",
+                    "id": "ac15d0e1-084d-462e-ba3b-eedfaf3c893f",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "fcfa702b-e500-45b5-aad1-9d0a738e4d2e",
+                    "path": "<Pointer>/press",
+                    "interactions": "Hold",
+                    "processors": "NormalizeVector2",
+                    "groups": "",
+                    "action": "Butão",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c91bf505-bf9c-476e-9c70-906d3790b08e",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Butão",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": [
+        {
+            "name": "New Control Scheme",
+            "bindingGroup": "New Control Scheme",
+            "devices": [
+                {
+                    "devicePath": "<Joystick>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        }
+    ]
+}
